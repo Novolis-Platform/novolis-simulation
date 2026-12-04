@@ -1,6 +1,6 @@
 # Release
 
-Packages publish from [novolis-simulation](https://github.com/Novolis-Platform/novolis-simulation) via GitHub Packages (`2026.1.*`).
+Packages publish from [novolis-simulation](https://github.com/Novolis-Platform/novolis-simulation) via GitHub Packages (`2027.0.*`).
 
 ## Versioning
 
