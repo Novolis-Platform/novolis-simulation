@@ -16,7 +16,7 @@ Planar agent motion on XZ using grid occupancy or static-world sphere sweeps.
 dotnet add package Novolis.Simulation.Kinematics
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 ## Quick start
 

@@ -14,7 +14,7 @@ Installs the core simulation stack (world, view, kinematics, builders, abstracti
 dotnet add package Novolis.Simulation
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 ## Quick start
 

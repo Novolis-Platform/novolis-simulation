@@ -17,7 +17,7 @@ GPU skinning stays in apps / Rendering backends.
 dotnet add package Novolis.Simulation.Humanoid.Skinning
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 ## Quick start
 

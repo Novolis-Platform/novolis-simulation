@@ -14,7 +14,7 @@ Spline-based race tracks, car controllers, sensors, rewards, and ASCII race debu
 dotnet add package Novolis.Simulation.Racing
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 ## Quick start
 

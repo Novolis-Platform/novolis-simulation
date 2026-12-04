@@ -14,7 +14,7 @@ Scene cameras, view poses, and controller rigs (orbit, free-look, tracking, firs
 dotnet add package Novolis.Simulation.View
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`).
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`).
 
 ## Quick start
 
